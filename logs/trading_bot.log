@@ -1,0 +1,4 @@
+2026-02-02 22:38:26,637 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-02 22:38:28,555 | INFO | bot.client | Order response: {}
+2026-02-02 22:39:32,735 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 20000.0, 'timeInForce': 'GTC'}
+2026-02-02 22:39:34,294 | INFO | bot.client | Order response: {}
